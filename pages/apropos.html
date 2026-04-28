@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>À propos - Agadir Car Rental</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h1>AGADIR CAR RENTAL</h1>
+          <p>Votre liberté sur la route</p>
+        </div>
+        <div class="menu-toggle">☰</div>
+        <ul class="nav-links">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="vehicules.html">Véhicules</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="apropos.html" class="active">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="reservation.html">Réservation</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="apropos-content">
+            <div class="apropos-text">
+              <h2>Qui sommes-nous ?</h2>
+              <p>
+                Créée en 2015, Agadir Car Rental est devenue une référence dans
+                le domaine de la location de véhicules à Agadir et dans la
+                région du Souss-Massa.
+              </p>
+
+              <p>
+                Notre mission est de vous offrir des véhicules de qualité,
+                entretenus régulièrement, à des prix compétitifs, avec un
+                service client irréprochable.
+              </p>
+
+              <p>
+                Basés au cœur d'Agadir, nous sommes idéalement situés pour vous
+                accueillir et vous faire découvrir cette magnifique région en
+                toute liberté.
+              </p>
+
+              <div class="apropos-stats">
+                <div class="stat">
+                  <div class="stat-nombre">5000+</div>
+                  <div class="stat-label">Clients satisfaits</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-nombre">50+</div>
+                  <div class="stat-label">Véhicules</div>
+                </div>
+                <div class="stat">
+                  <div class="stat-nombre">8 ans</div>
+                  <div class="stat-label">d'expérience</div>
+                </div>
+              </div>
+
+              <a href="reservation.html" class="btn-primary"
+                >Réservez dès maintenant</a
+              >
+            </div>
+            <div class="apropos-image">
+              <img
+                src="https://images.unsplash.com/photo-1568605117036-5fe5e7fa0ac7?w=600"
+                alt="Notre équipe Agadir Car Rental"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section bg-light">
+        <div class="container">
+          <h2 class="section-title">Nos engagements</h2>
+          <div class="raisons-grid">
+            <div class="raison-card">
+              <div class="raison-icon">✓</div>
+              <h3>Transparence</h3>
+              <p>
+                Pas de frais cachés, ce qui est annoncé est ce que vous payez
+              </p>
+            </div>
+            <div class="raison-card">
+              <div class="raison-icon">🔒</div>
+              <h3>Sécurité</h3>
+              <p>Véhicules régulièrement contrôlés et entretenus</p>
+            </div>
+            <div class="raison-card">
+              <div class="raison-icon">💬</div>
+              <h3>Service client</h3>
+              <p>Une équipe à votre écoute et disponible 7j/7</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Agadir Car Rental</h3>
+            <p>
+              Votre partenaire de confiance pour la location de véhicules à
+              Agadir et ses environs.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Coordonnées</h3>
+            <p>📍 Boulevard Mohamed V, Agadir</p>
+            <p>📞 +212 5XX XX XX XX</p>
+            <p>✉️ contact@agadircarrental.ma</p>
+          </div>
+          <div class="footer-section">
+            <h3>Liens rapides</h3>
+            <ul>
+              <li><a href="../index.html">Accueil</a></li>
+              <li><a href="vehicules.html">Véhicules</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Suivez-nous</h3>
+            <div class="social-links">
+              <a href="#">📘</a>
+              <a href="#">📷</a>
+              <a href="#">🎵</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Agadir Car Rental - Tous droits réservés</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document
+        .querySelector(".menu-toggle")
+        .addEventListener("click", function () {
+          document.querySelector(".nav-links").classList.toggle("active");
+        });
+    </script>
+  </body>
+</html>

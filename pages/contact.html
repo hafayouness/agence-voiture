@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Agadir Car Rental</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h1>AGADIR CAR RENTAL</h1>
+          <p>Votre liberté sur la route</p>
+        </div>
+        <div class="menu-toggle">☰</div>
+        <ul class="nav-links">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="vehicules.html">Véhicules</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="reservation.html">Réservation</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Contactez-nous</h2>
+          <p class="section-subtitle">
+            Nous sommes à votre disposition pour répondre à toutes vos questions
+          </p>
+
+          <div class="contact-grid">
+            <div>
+              <div class="contact-info">
+                <h3 style="margin-bottom: 1.5rem">Nos coordonnées</h3>
+
+                <div class="contact-item">
+                  <div class="contact-icon">📍</div>
+                  <div>
+                    <h4>Adresse</h4>
+                    <p>Boulevard Mohamed V, Agadir 80000, Maroc</p>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">📞</div>
+                  <div>
+                    <h4>Téléphone</h4>
+                    <p>+212 528 XX XX XX</p>
+                    <p>+212 666 XX XX XX (WhatsApp)</p>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">✉️</div>
+                  <div>
+                    <h4>Email</h4>
+                    <p>contact@agadircarrental.ma</p>
+                    <p>reservation@agadircarrental.ma</p>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">⏰</div>
+                  <div>
+                    <h4>Horaires d'ouverture</h4>
+                    <p>Lundi - Samedi : 8h00 - 20h00</p>
+                    <p>Dimanche : 9h00 - 18h00</p>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">🌐</div>
+                  <div>
+                    <h4>Suivez-nous</h4>
+                    <div class="social-links" style="margin-top: 10px">
+                      <a href="#" style="font-size: 1.2rem">Facebook</a>
+                      <a href="#" style="font-size: 1.2rem">Instagram</a>
+                      <a href="#" style="font-size: 1.2rem">LinkedIn</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <form
+                class="form-container"
+                id="contactForm"
+                style="max-width: 100%"
+              >
+                <div class="form-group">
+                  <label for="nom">Nom *</label>
+                  <input type="text" id="nom" name="nom" required />
+                  <span class="error-message" id="nomError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="prenom">Prénom *</label>
+                  <input type="text" id="prenom" name="prenom" required />
+                  <span class="error-message" id="prenomError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" required />
+                  <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="telephone">Téléphone *</label>
+                  <input type="tel" id="telephone" name="telephone" required />
+                  <span class="error-message" id="telephoneError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="sujet">Sujet *</label>
+                  <select id="sujet" name="sujet" required>
+                    <option value="">Sélectionnez un sujet</option>
+                    <option value="information">Demande d'information</option>
+                    <option value="reservation">
+                      Question sur réservation
+                    </option>
+                    <option value="devis">Demande de devis</option>
+                    <option value="reclamation">Réclamation</option>
+                    <option value="partenariat">
+                      Proposition de partenariat
+                    </option>
+                    <option value="autre">Autre</option>
+                  </select>
+                  <span class="error-message" id="sujetError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Message *</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    required
+                  ></textarea>
+                  <span class="error-message" id="messageError"></span>
+                </div>
+
+                <div class="form-group">
+                  <label style="display: flex; align-items: center; gap: 10px">
+                    <input type="checkbox" id="consentement" required />
+                    J'accepte que mes données soient utilisées pour répondre à
+                    ma demande *
+                  </label>
+                  <span class="error-message" id="consentementError"></span>
+                </div>
+
+                <button
+                  type="submit"
+                  class="btn-primary"
+                  id="submitBtn"
+                  style="width: 100%"
+                >
+                  Envoyer le message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section bg-light">
+        <div class="container">
+          <h2 class="section-title">Notre emplacement</h2>
+          <div class="map-container">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d215587.89275219986!2d-9.649619461560476!3d30.42037732129919!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdb3b77d86e5d9e1%3A0x3ae6f61d2be8d9dc!2sAgadir%2C%20Maroc!5e0!3m2!1sfr!2sfr!4v1702141234567!5m2!1sfr!2sfr"
+              width="100%"
+              height="450"
+              style="border: 0"
+              allowfullscreen=""
+              loading="lazy"
+              title="Carte Google Maps - Agadir"
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Agadir Car Rental</h3>
+            <p>
+              Votre partenaire de confiance pour la location de véhicules à
+              Agadir et ses environs.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Coordonnées</h3>
+            <p>📍 Boulevard Mohamed V, Agadir</p>
+            <p>📞 +212 528 XX XX XX</p>
+            <p>✉️ contact@agadircarrental.ma</p>
+          </div>
+          <div class="footer-section">
+            <h3>Liens rapides</h3>
+            <ul>
+              <li><a href="../index.html">Accueil</a></li>
+              <li><a href="vehicules.html">Véhicules</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="reservation.html">Réservation</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Newsletter</h3>
+            <p>Recevez nos offres spéciales</p>
+            <div style="display: flex; margin-top: 10px">
+              <input
+                type="email"
+                placeholder="Votre email"
+                style="
+                  padding: 8px;
+                  border: none;
+                  border-radius: 5px 0 0 5px;
+                  flex: 1;
+                "
+              />
+              <button
+                style="
+                  background: #ff6b35;
+                  border: none;
+                  padding: 8px 15px;
+                  border-radius: 0 5px 5px 0;
+                  cursor: pointer;
+                "
+              >
+                OK
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Agadir Car Rental - Tous droits réservés</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/contact.js"></script>
+  </body>
+</html>

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Réservation - Agadir Car Rental</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h1>AGADIR CAR RENTAL</h1>
+          <p>Votre liberté sur la route</p>
+        </div>
+        <div class="menu-toggle">☰</div>
+        <ul class="nav-links">
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="vehicules.html">Véhicules</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="reservation.html" class="active">Réservation</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <h2 class="section-title">Réservez votre véhicule</h2>
+          <p class="section-subtitle">
+            Remplissez le formulaire ci-dessous pour réserver votre voiture
+          </p>
+
+          <form class="form-container" id="reservationForm">
+            <div class="form-group">
+              <label for="nom_complet">Nom complet *</label>
+              <input type="text" id="nom_complet" name="nom_complet" required />
+              <span class="error-message" id="nom_completError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email_reservation">Email *</label>
+              <input
+                type="email"
+                id="email_reservation"
+                name="email_reservation"
+                required
+              />
+              <span class="error-message" id="email_reservationError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="telephone_reservation">Téléphone *</label>
+              <input
+                type="tel"
+                id="telephone_reservation"
+                name="telephone_reservation"
+                required
+              />
+              <span
+                class="error-message"
+                id="telephone_reservationError"
+              ></span>
+            </div>
+
+            <div class="form-group">
+              <label for="vehicule">Véhicule souhaité *</label>
+              <select id="vehicule" name="vehicule" required>
+                <option value="">Sélectionnez un véhicule</option>
+                <option value="Hyundai Tucson">
+                  Hyundai Tucson - 450 DH/jour
+                </option>
+                <option value="Mercedes GLC">Mercedes GLC - 950 DH/jour</option>
+                <option value="Dacia Sandero">
+                  Dacia Sandero - 250 DH/jour
+                </option>
+                <option value="Renault Clio">Renault Clio - 280 DH/jour</option>
+                <option value="Mercedes Classe E">
+                  Mercedes Classe E - 800 DH/jour
+                </option>
+                <option value="BMW Série 3">BMW Série 3 - 750 DH/jour</option>
+                <option value="Toyota Land Cruiser">
+                  Toyota Land Cruiser - 700 DH/jour
+                </option>
+                <option value="Range Rover Evoque">
+                  Range Rover Evoque - 1100 DH/jour
+                </option>
+              </select>
+              <span class="error-message" id="vehiculeError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="date_debut">Date de début *</label>
+              <input type="date" id="date_debut" name="date_debut" required />
+              <span class="error-message" id="date_debutError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="date_fin">Date de fin *</label>
+              <input type="date" id="date_fin" name="date_fin" required />
+              <span class="error-message" id="date_finError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="options">Options supplémentaires</label>
+              <select id="options" name="options">
+                <option value="aucune">Aucune option</option>
+                <option value="GPS">GPS (+30 DH/jour)</option>
+                <option value="siege_bebe">Siège bébé (+50 DH/jour)</option>
+                <option value="chaines">Chaînes à neige (+20 DH/jour)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label>Prix total estimé</label>
+              <div
+                id="prixTotal"
+                style="font-size: 1.5rem; font-weight: bold; color: #ff6b35"
+              >
+                0 DH
+              </div>
+              <small
+                >* Calculé sur la base du nombre de jours et des options
+                sélectionnées</small
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="message_reservation">Message (optionnel)</label>
+              <textarea
+                id="message_reservation"
+                name="message_reservation"
+                rows="3"
+                placeholder="Informations complémentaires..."
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label style="display: flex; align-items: center; gap: 10px">
+                <input type="checkbox" id="cgv" required />
+                J'accepte les conditions générales de location *
+              </label>
+              <span class="error-message" id="cgvError"></span>
+            </div>
+
+            <button
+              type="submit"
+              class="btn-primary"
+              id="submitReservationBtn"
+              style="width: 100%"
+            >
+              Confirmer la réservation
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Agadir Car Rental</h3>
+            <p>
+              Votre partenaire de confiance pour la location de véhicules à
+              Agadir et ses environs.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h3>Coordonnées</h3>
+            <p>📍 Boulevard Mohamed V, Agadir</p>
+            <p>📞 +212 528336912</p>
+            <p>✉️ contact@agadircarrental.ma</p>
+          </div>
+          <div class="footer-section">
+            <h3>Liens rapides</h3>
+            <ul>
+              <li><a href="../index.html">Accueil</a></li>
+              <li><a href="vehicules.html">Véhicules</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="reservation.html">Réservation</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Suivez-nous</h3>
+            <div class="social-links">
+              <a href="#">📘</a>
+              <a href="#">📷</a>
+              <a href="#">🎵</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Agadir Car Rental - Tous droits réservés</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/reservation.js"></script>
+  </body>
+</html>
